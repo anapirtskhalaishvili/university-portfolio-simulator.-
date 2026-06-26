@@ -30,8 +30,8 @@ def academic_year_order(series: pd.Series) -> pd.Series:
 
 def load_data(root: str | Path) -> dict[str, pd.DataFrame]:
     root = Path(root)
-    raw = root / "data" / "raw"
-    processed = root / "data" / "processed"
+    raw = root
+    processed = root / "processed"
 
     files = {
         "academic_years": raw / "dim_academic_years.csv",
